@@ -4,21 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Es Gross Radyo</title>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
+<script src="https://jsdelivr.net"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-
 body{
   font-family:Arial,Helvetica,sans-serif;
-  background:url("bg.jpg") center/cover no-repeat fixed;
+  background:url("https://github.io") center/cover no-repeat fixed;
   min-height:100vh;
   display:flex;
   justify-content:center;
   align-items:flex-end;
   color:#fff;
 }
-
 body::before{
   content:"";
   position:fixed;
@@ -26,7 +23,6 @@ body::before{
   background:rgba(0,0,0,.35);
   z-index:-1;
 }
-
 /* ANA CAM */
 #overlay{
   width:95%;
@@ -38,7 +34,6 @@ body::before{
   padding:18px;
   box-shadow:0 20px 50px rgba(0,0,0,.4);
 }
-
 /* ÜST */
 .topBar{
   display:flex;
@@ -48,18 +43,15 @@ body::before{
   gap:6px;
   margin-bottom:20px;
 }
-
 #baslik{
   font-size:26px;
   font-weight:600;
 }
-
 #canli{
   font-size:14px;
   color:#28ff63;
   font-weight:bold;
 }
-
 /* KONTROL */
 .mainCard{
   background:rgba(255,255,255,.05);
@@ -67,7 +59,6 @@ body::before{
   border-radius:20px;
   margin-bottom:20px;
 }
-
 .controlRow{
   display:flex;
   align-items:center;
@@ -75,7 +66,6 @@ body::before{
   gap:18px;
   flex-wrap:wrap;
 }
-
 button{
   border:none;
   border-radius:14px;
@@ -84,39 +74,32 @@ button{
   font-weight:bold;
   cursor:pointer;
 }
-
 #play{background:#ffc107;color:#111;}
 #pause{background:#ff3d4f;color:#fff;}
-
 #volumeBox{
   display:flex;
   align-items:center;
   gap:8px;
 }
-
 #volume{
   width:180px;
 }
-
 /* SAAT + HAVA */
 #rightWidgets{
   margin-left:auto;
   display:flex;
   gap:14px;
 }
-
 #weatherBox{
   padding:12px;
   border-radius:16px;
   background:linear-gradient(135deg,#182848,#4b6cb7);
   text-align:center;
 }
-
 #weatherTemp{
   font-size:24px;
   font-weight:bold;
 }
-
 #clockBox{
   background:#fff;
   color:#111;
@@ -124,28 +107,23 @@ button{
   border-radius:16px;
   text-align:center;
 }
-
 #clockTime{
   font-size:30px;
   font-weight:bold;
 }
-
 /* ŞARKI */
 .songRow{
   margin-top:18px;
 }
-
 #durum{
   font-size:26px;
   font-weight:600;
 }
-
 #siradaki{
   font-size:14px;
   opacity:.6;
   margin-top:4px;
 }
-
 /* İSTEK */
 #istekBolum{
   margin-top:18px;
@@ -156,98 +134,81 @@ button{
   gap:10px;
   flex-wrap:wrap;
 }
-
 #istekBolum input{
   padding:10px;
   border:none;
   border-radius:8px;
 }
-
 #istekBolum button{
   background:#ffc107;
   color:#111;
 }
-
 /* MOBİL */
 @media(max-width:600px){
   body{
     align-items:flex-start;
   }
-
   #overlay{
     margin:12px;
     padding:18px;
   }
-
   .controlRow{
     flex-direction:column;
     align-items:stretch;
   }
-
   #volume{
     width:100%;
   }
-
   #rightWidgets{
     flex-direction:row;
     justify-content:flex-start;
     margin-top:10px;
   }
-
   #durum{
     font-size:22px;
   }
 }
-
 .controlRow{
   display:flex;
   align-items:center;
   gap:20px;
   flex-wrap:wrap;
 }
-
 .songRow{
   flex:1;
   min-width:250px;
 }
-
 #rightWidgets{
   margin-left:auto;
   display:flex;
   gap:15px;
   align-items:center;
 }
-
 .controlRow{
   display:flex;
   align-items:center;
   gap:20px;
   flex-wrap:wrap;
 }
-
 #rightWidgets{
   margin-left:auto;
   display:flex;
   gap:14px;
   align-items:center;
 }
-
 .songRow{
   margin-top:18px;
 }
-  
 #canli{
   color:#28ff63;
   font-weight:600;
   animation:pulse 1.5s infinite;
 }
-
 @keyframes pulse{
   0%{transform:scale(1); opacity:1;}
   50%{transform:scale(1.08); opacity:.6;}
   100%{transform:scale(1); opacity:1;}
 }
-
 #play {
   background: linear-gradient(135deg, #f7971e, #ffd200);
   color: #111;
@@ -264,16 +225,13 @@ button{
   transition: all 0.3s ease;
   letter-spacing: 1px;
 }
-
 #play:hover {
   transform: scale(1.06);
   box-shadow: 0 6px 28px rgba(255,200,0,0.7);
 }
-
 #play .btn-icon {
   font-size: 20px;
 }
-
 #pause {
   background: linear-gradient(135deg, #ff416c, #ff4b2b);
   color: #fff;
@@ -289,12 +247,10 @@ button{
   box-shadow: 0 4px 20px rgba(255,60,60,0.5);
   transition: all 0.3s ease;
 }
-
 #pause:hover {
   transform: scale(1.1);
   box-shadow: 0 6px 28px rgba(255,60,60,0.7);
-}  
-
+}
 #istekBolum {
   margin-top: 20px;
   background: rgba(255,255,255,0.06);
@@ -302,7 +258,6 @@ button{
   border-radius: 24px;
   padding: 24px 28px;
 }
-
 .istek-baslik {
   font-size: 18px;
   font-weight: 700;
@@ -311,7 +266,6 @@ button{
   letter-spacing: 1px;
   text-align: center;
 }
-
 .istek-form {
   display: flex;
   gap: 12px;
@@ -319,7 +273,6 @@ button{
   align-items: center;
   justify-content: center;
 }
-
 .istek-input-grup {
   display: flex;
   align-items: center;
@@ -331,18 +284,15 @@ button{
   min-width: 200px;
   transition: all 0.3s;
 }
-
 .istek-input-grup:focus-within {
   border-color: #ffd200;
   background: rgba(255,210,0,0.1);
   box-shadow: 0 0 12px rgba(255,210,0,0.2);
 }
-
 .istek-ikon {
   font-size: 18px;
   margin-right: 8px;
 }
-
 .istek-input-grup input {
   background: transparent;
   border: none;
@@ -352,11 +302,9 @@ button{
   padding: 14px 0;
   width: 100%;
 }
-
 .istek-input-grup input::placeholder {
   color: rgba(255,255,255,0.4);
 }
-
 .istek-btn {
   background: linear-gradient(135deg, #f7971e, #ffd200);
   color: #111;
@@ -373,12 +321,10 @@ button{
   transition: all 0.3s ease;
   letter-spacing: 1px;
 }
-
 .istek-btn:hover {
   transform: scale(1.06);
   box-shadow: 0 6px 28px rgba(255,200,0,0.6);
 }
-
 #istekDurum {
   text-align: center;
   margin-top: 14px;
@@ -386,7 +332,6 @@ button{
   color: #28ff63;
   font-weight: 600;
 }
-
 /* MOBİL */
 @media(max-width:600px){
   .istek-form {
@@ -400,7 +345,6 @@ button{
     justify-content: center;
   }
 }
-
 /* ======= İMZA ======= */
 #imza{
   display:flex;
@@ -409,7 +353,6 @@ button{
   padding-right:6px;
   width:100%;
 }
-
 .imza-text{
   font-size:10px;
   letter-spacing:1.5px;
@@ -418,558 +361,356 @@ button{
   font-weight:400;
   transition:color .3s ease;
 }
-
 .imza-text b{
   color:rgba(255,255,255,.35);
   font-weight:600;
   letter-spacing:2px;
 }
-
 #imza:hover .imza-text{
   color:rgba(255,255,255,.4);
 }
-
 #imza:hover .imza-text b{
   color:rgba(255,210,0,.7);
 }
-  
 </style>
 </head>
-
 <body>
-
 <div id="overlay">
-
   <div class="topBar">
     <div>
       <div id="baslik">📻 DJ‑ESGROSS RADYO</div>
       <div id="canli">🔴 CANLI YAYIN</div>
     </div>
-
-    
-  <div class="mainCard">
-
-  <!-- ÜST SATIR -->
-  <div class="controlRow">
-
-  <button id="play">
-    <span class="btn-icon">▶</span>
-    <span class="btn-text">DİNLEMEYE BAŞLA</span>
-  </button>
-  
-  <button id="pause">
-    <span class="btn-icon">⏸</span>
-  </button>
-
-    <div id="volumeBox">
-      🔊
-      <input type="range"
-             id="volume"
-             min="0"
-             max="1"
-             step="0.01"
-             value="1">
-    </div>
-
-    <!-- HAVA + SAAT -->
-    <div id="rightWidgets">
-      <div id="weatherBox">
-        <div id="weatherCity">📍 Diyarbakır</div>
-        <div id="weatherTemp">--°C</div>
-        <div id="weatherDesc">Yükleniyor...</div>
+    <div class="mainCard">
+      <!-- ÜST SATIR -->
+      <div class="controlRow">
+        <button id="play">
+          <span class="btn-icon">▶</span>
+          <span class="btn-text">DİNLEMEYE BAŞLA</span>
+        </button>
+        <button id="pause">
+          <span class="btn-icon">⏸</span>
+        </button>
+        <div id="volumeBox">
+          🔊
+          <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        </div>
+        <!-- HAVA + SAAT -->
+        <div id="rightWidgets">
+          <div id="weatherBox">
+            <div id="weatherCity">📍 Diyarbakır</div>
+            <div id="weatherTemp">--°C</div>
+            <div id="weatherDesc">Yükleniyor...</div>
+          </div>
+          <div id="clockBox">
+            <div id="clockTime">00:00</div>
+            <div id="clockDate">26.07.2026</div>
+            <div id="clockDay">Pazar</div>
+          </div>
+        </div>
       </div>
-
-      <div id="clockBox">
-        <div id="clockTime">00:00</div>
-        <div id="clockDate">26.07.2026</div>
-        <div id="clockDay">Pazar</div>
+      <!-- ALT SATIR (ŞARKI) -->
+      <div class="songRow">
+        <div id="durum"></div>
+        <div id="siradaki"></div>
       </div>
     </div>
-
-  </div>
-
-  <!-- ALT SATIR (ŞARKI) -->
-  <div class="songRow">
-    <div id="durum"></div>
-    <div id="siradaki"></div>
-  </div>
-
-</div>
-
-  <div id="istekBolum">
-  <div class="istek-baslik">
-    ⭐ Şarkı İsteği Gönder
-  </div>
-  <div class="istek-form">
-    <div class="istek-input-grup">
-      <span class="istek-ikon">👤</span>
-      <input id="istekAd" type="text" placeholder="Adınız">
+    <div id="istekBolum">
+      <div class="istek-baslik">
+        ⭐ Şarkı İsteği Gönder
+      </div>
+      <div class="istek-form">
+        <div class="istek-input-grup">
+          <span class="istek-ikon">👤</span>
+          <input id="istekAd" type="text" placeholder="Adınız">
+        </div>
+        <div class="istek-input-grup">
+          <span class="istek-ikon">🎤</span>
+          <input id="istekMesaj" type="text" placeholder="Şarkıcı - Şarkı Adı">
+        </div>
+        <button class="istek-btn" onclick="istekGonder()">
+          <span>🎧</span>
+          <span>GÖNDER</span>
+        </button>
+      </div>
+      <div id="istekDurum"></div>
     </div>
-    <div class="istek-input-grup">
-      <span class="istek-ikon">🎤</span>
-      <input id="istekMesaj" type="text" placeholder="Şarkıcı - Şarkı Adı">
-    </div>
-    <button class="istek-btn" onclick="istekGonder()">
-      <span>🎧</span>
-      <span>GÖNDER</span>
-    </button>
   </div>
-  <div id="istekDurum"></div>
 </div>
-
-</div>
-
 <div id="imza">
   <span class="imza-text">Designed, Developed &amp; Broadcast by <b>CESUR</b></span>
 </div>
-  
 <audio id="player"></audio>
-
 <script>
-const PROJECT_URL="https://xiidhsrcyjtcwcwbomga.supabase.co";
+const PROJECT_URL="https://supabase.co";
 const ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhpaWRoc3JjeWp0Y3djd2JvbWdhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ4OTk5ODgsImV4cCI6MjEwMDQ3NTk4OH0.HZGLnrC5zCJAGVdvM6utFvyr0c_0eoyQ9ZxvstPYpuk";
 const client=supabase.createClient(PROJECT_URL,ANON_KEY);
+
+const BASE_URL = "https://github.io";
 
 const player=document.getElementById("player");
 const durum=document.getElementById("durum");
 const siradakiEl=document.getElementById("siradaki");
-
 let muzikler = [];
 let jingles = [];
 let anonslar = [];
 
 // JINGLE
 jingles.push({
-    title:"Jingle",
-    type:"jingle",
-    url:"https://esgrossteknik-radyo.github.io/radyo/jingle/jingil.mp3"
+  title:"Jingle",
+  type:"jingle",
+  url:`${BASE_URL}/jingle/jingil.mp3`
 });
 
-// ANONSLAR (dosyalar sunucuya yüklenince 7'yi değiştir)
-const ANONS_SAYISI = 0;  // ← Şu an anons yok, 0 bırak
-
+// ANONSLAR (dosyalar sunucuya yüklenince sayıyı değiştir)
+const ANONS_SAYISI = 0; // ← Şu an anons yok, 0 bırak
 for(let i = 1; i <= ANONS_SAYISI; i++){
-    anonslar.push({
-        title: "Anons " + i,
-        type: "anons",
-        url: `https://mansurgrossradyo.github.io/radyo/anons/anons%20(${i}).mp3`
-    });
+  anonslar.push({
+    title: "Anons " + i,
+    type: "anons",
+    url: `${BASE_URL}/anons/anons%20(${i}).mp3`
+  });
 }
 
-  
 const githubMuzikler = [];
-
 for(let i=1;i<=130;i++){
-
-    let dosya;
-
-    if(i<=5){
-        dosya = `muzik(${i}).mp3`;
-    }else{
-        dosya = `muzik%20(${i}).mp3`;
-    }
-
-    githubMuzikler.push({
-        title:"Müzik "+i,
-        type:"music",
-        url:`https://mansurgrossradyo.github.io/radyo/muzik/${dosya}`
-    });
-
+  let dosya;
+  if(i<=5){
+    dosya = `muzik(${i}).mp3`;
+  }else{
+    dosya = `muzik%20(${i}).mp3`;
+  }
+Kodu dikkatli kullanın.
+githubMuzikler.push({
+title:"Müzik "+i,
+type:"music",
+url:${BASE_URL}/muzik/${dosya}
+});
 }
-
 console.log("GitHub müzik sayısı:",githubMuzikler.length);
 let sira = 0;
 let adim = 0;
-  
 karistir(githubMuzikler);
-  
 let calisiyor = false;
-  
 let ezanSaatleri = {};
 let ezanModu = false;
-
 async function verileriYukle(){
-
-    const { data } = await client
-  .from("songs")
-  .select("*");
-
+const { data } = await client
+.from("songs")
+.select("*");
 const bugun = new Date().toISOString().split("T")[0];
-
 muzikler = githubMuzikler.concat(
 (data || []).filter(x =>
-  x.type === "music" &&
-  (!x.start_date || x.start_date <= bugun) &&
-  (!x.end_date   || x.end_date >= bugun)
-));
-
+x.type === "music" &&
+(!x.start_date || x.start_date <= bugun) &&
+(!x.end_date || x.end_date >= bugun)
+)
+);
 karistir(muzikler);
-
 console.log("Toplam müzik:", muzikler.length);
-
-}  
-function karistir(dizi){
-
-    for(let i=dizi.length-1;i>0;i--){
-
-        const j=Math.floor(Math.random()*(i+1));
-
-        [dizi[i],dizi[j]]=[dizi[j],dizi[i]];
-
-    }
-
 }
-  
+function karistir(dizi){
+for(let i=dizi.length-1;i>0;i--){
+const j=Math.floor(Math.random()*(i+1));
+[dizi[i],dizi[j]]=[dizi[j],dizi[i]];
+}
+}
 /* ===== RADYO ÇALMA SİSTEMİ ===== */
-
 let gecisKilidi = false;
 let oynatmaKimligi = 0;
-
 function cal() {
-
-    if (!muzikler.length || ezanModu) return;
-
-    let aktif;
-
-    if (adim === 0) {
-
-        aktif = muzikler[sira];
-
-        durum.innerText = "🎵 " + (aktif.title || "Müzik");
-
-        siradakiEl.innerText =
-            "Sıradaki: " +
-            (muzikler[(sira + 1) % muzikler.length]?.title || "-");
-
-    }
-
-    else if (adim === 1) {
-
-        if (!jingles.length) {
-            gec();
-            return;
-        }
-
-        aktif = jingles[Math.floor(Math.random() * jingles.length)];
-
-        durum.innerText = "🔔 Jingle";
-
-    }
-
-    else if (adim === 2) {
-
-        if (!anonslar.length) {
-            sonrakiMuzik();
-            return;
-        }
-
-        aktif = anonslar[Math.floor(Math.random() * anonslar.length)];
-
-        durum.innerText = "📢 Anons";
-
-    }
-
-    if (!aktif || !aktif.url) {
-        gec();
-        return;
-    }
-
-    const kimlik = ++oynatmaKimligi;
-
-    gecisKilidi = false;
-
-    player.src = aktif.url;
-
-    player.play().then(() => {
-
-        if (kimlik !== oynatmaKimligi) return;
-
-        calisiyor = true;
-
-    }).catch(err => {
-
-        if (kimlik !== oynatmaKimligi) return;
-
-        console.warn("Dosya çalınamadı:", aktif.url);
-
-        hataliDosyaGec(kimlik);
-
-    });
-
+if (!muzikler.length || ezanModu) return;
+let aktif;
+if (adim === 0) {
+aktif = muzikler[sira];
+durum.innerText = "🎵 " + (aktif.title || "Müzik");
+siradakiEl.innerText = "Sıradaki: " + (muzikler[(sira + 1) % muzikler.length]?.title || "-");
+} else if (adim === 1) {
+if (!jingles.length) {
+gec();
+return;
 }
-
-
+aktif = jingles[Math.floor(Math.random() * jingles.length)];
+durum.innerText = "🔔 Jingle";
+} else if (adim === 2) {
+if (!anonslar.length) {
+sonrakiMuzik();
+return;
+}
+aktif = anonslar[Math.floor(Math.random() * anonslar.length)];
+durum.innerText = "📢 Anons";
+}
+if (!aktif || !aktif.url) {
+gec();
+return;
+}
+const kimlik = ++oynatmaKimligi;
+gecisKilidi = false;
+player.src = aktif.url;
+player.play().then(() => {
+if (kimlik !== oynatmaKimligi) return;
+calisiyor = true;
+}).catch(err => {
+if (kimlik !== oynatmaKimligi) return;
+console.warn("Dosya çalınamadı:", aktif.url);
+hataliDosyaGec(kimlik);
+});
+}
 /* ===== HATALI DOSYAYI ATLA ===== */
-
 function hataliDosyaGec(kimlik) {
-
-    if (ezanModu) return;
-
-    if (kimlik !== oynatmaKimligi) return;
-
-    if (gecisKilidi) return;
-
-    gecisKilidi = true;
-
-    // Anons yoksa doğrudan müziğe geç
-    if (adim === 2) {
-
-        console.log("Anons bulunamadı, müziğe geçiliyor.");
-
-        sonrakiMuzik();
-
-        return;
-    }
-
-    // Jingle yoksa anonsa geç
-    if (adim === 1) {
-
-        console.log("Jingle bulunamadı.");
-
-        gec();
-
-        return;
-    }
-
-    // Müzik yoksa sonraki müziği dene
-    if (adim === 0) {
-
-        console.log("Müzik bulunamadı.");
-
-        sonrakiMuzik();
-
-    }
-
+if (ezanModu) return;
+if (kimlik !== oynatmaKimligi) return;
+if (gecisKilidi) return;
+gecisKilidi = true;
+// Anons yoksa doğrudan müziğe geç
+if (adim === 2) {
+console.log("Anons bulunamadı, müziğe geçiliyor.");
+sonrakiMuzik();
+return;
 }
-
-
+// Jingle yoksa anonsa geç
+if (adim === 1) {
+console.log("Jingle bulunamadı.");
+gec();
+return;
+}
+// Müzik yoksa sonraki müziği dene
+if (adim === 0) {
+console.log("Müzik bulunamadı.");
+sonrakiMuzik();
+}
+}
 /* ===== NORMAL GEÇİŞ ===== */
-
 function gec() {
-
-    if (ezanModu) return;
-
-    if (adim === 0) {
-
-        // Müzik bitti → Jingle
-        adim = 1;
-
-    }
-
-    else if (adim === 1) {
-
-        // Jingle bitti → Anons
-        adim = 2;
-
-    }
-
-    else if (adim === 2) {
-
-        // Anons bitti → Müzik
-        sonrakiMuzik();
-
-        return;
-
-    }
-
-    cal();
-
+if (ezanModu) return;
+if (adim === 0) {
+// Müzik bitti → Jingle
+adim = 1;
+} else if (adim === 1) {
+// Jingle bitti → Anons
+adim = 2;
+} else if (adim === 2) {
+// Anons bitti → Müzik
+sonrakiMuzik();
+return;
 }
-
-
+cal();
+}
 /* ===== SONRAKİ MÜZİK ===== */
-
 function sonrakiMuzik() {
-
-    adim = 0;
-
-    sira++;
-
-    if (sira >= muzikler.length) {
-
-        karistir(muzikler);
-
-        sira = 0;
-
-    }
-
-    cal();
-
+adim = 0;
+sira++;
+if (sira >= muzikler.length) {
+karistir(muzikler);
+sira = 0;
 }
-
-
+cal();
+}
 /* ===== DOSYA BİTİNCE ===== */
-
 player.onended = function() {
-
-    if (ezanModu) return;
-
-    gec();
-
+if (ezanModu) return;
+gec();
 };
-
-
 /* ===== DOSYA BULUNAMAZSA ===== */
-
 player.onerror = function() {
-
-    console.warn("Dosya bulunamadı:", player.src);
-
-    hataliDosyaGec(oynatmaKimligi);
-
+console.warn("Dosya bulunamadı:", player.src);
+hataliDosyaGec(oynatmaKimligi);
 };
-
 document.getElementById("play").onclick = async()=>{
-
-    console.log("PLAY BASILDI");
-
-    if(!muzikler.length){
-        await verileriYukle();
-    }
-
-    console.log("Müzik listesi:", muzikler);
-
-    if(muzikler.length === 0){
-        console.log("Müzik bulunamadı");
-        return;
-    }
-
-    cal();
-
+console.log("PLAY BASILDI");
+if(!muzikler.length){
+await verileriYukle();
+}
+console.log("Müzik listesi:", muzikler);
+if(muzikler.length === 0){
+console.log("Müzik bulunamadı");
+return;
+}
+cal();
 };
-
-
 document.getElementById("pause").onclick=()=>{
-    player.pause();
+player.pause();
 };
-
-
 document.getElementById("volume").oninput=e=>{
-    player.volume=e.target.value;
+player.volume=e.target.value;
 };
-
 /* ===== SAAT ===== */
 function saatGuncelle(){
-
-    const d = new Date();
-
-    document.getElementById("clockTime").innerText =
-        String(d.getHours()).padStart(2,"0")+":"+
-        String(d.getMinutes()).padStart(2,"0");
-
-    document.getElementById("clockDate").innerText =
-        String(d.getDate()).padStart(2,"0")+"."+
-        String(d.getMonth()+1).padStart(2,"0")+"."+
-        d.getFullYear();
-
-    const gunler=[
-        "Pazar",
-        "Pazartesi",
-        "Salı",
-        "Çarşamba",
-        "Perşembe",
-        "Cuma",
-        "Cumartesi"
-    ];
-
-    document.getElementById("clockDay").innerText =
-        gunler[d.getDay()];
-
+const d = new Date();
+document.getElementById("clockTime").innerText =
+String(d.getHours()).padStart(2,"0")+":"+
+String(d.getMinutes()).padStart(2,"0");
+document.getElementById("clockDate").innerText =
+String(d.getDate()).padStart(2,"0")+"."+
+String(d.getMonth()+1).padStart(2,"0")+"."+
+d.getFullYear();
+const gunler=[
+"Pazar",
+"Pazartesi",
+"Salı",
+"Çarşamba",
+"Perşembe",
+"Cuma",
+"Cumartesi"
+];
+document.getElementById("clockDay").innerText = gunler[d.getDay()];
 }
-setInterval(saatGuncelle,1000); saatGuncelle();
-
+setInterval(saatGuncelle,1000);
+saatGuncelle();
 /* ===== HAVA DURUMU (Diyarbakır) ===== */
 async function havaDurumu(){
- const res=await fetch("https://api.open-meteo.com/v1/forecast?latitude=37.9144&longitude=40.2306&current_weather=true");
- const j=await res.json();
- const sicaklik = j.current_weather.temperature;
-
+const res=await fetch("open-meteo.com");
+const j=await res.json();
+const sicaklik = j.current_weather.temperature;
 const kod = j.current_weather.weathercode;
-
 let aciklama = "Açık";
-
 if(kod>=1 && kod<=3) aciklama="Parçalı Bulutlu";
 if(kod>=45 && kod<=48) aciklama="Sisli";
 if(kod>=51 && kod<=67) aciklama="Yağmurlu";
 if(kod>=71 && kod<=77) aciklama="Karlı";
 if(kod>=95) aciklama="Fırtına";
-
-document.getElementById("weatherTemp").innerText =
-sicaklik+"°C";
-
-document.getElementById("weatherDesc").innerText =
-aciklama;
+document.getElementById("weatherTemp").innerText = sicaklik+"°C";
+document.getElementById("weatherDesc").innerText = aciklama;
 }
 havaDurumu();
-
 ezan();
-
 setInterval(ezanKontrol,1000);
-  
 /* ===== EZAN SAATİ ===== */
 async function ezan(){
-
-    const r = await fetch("https://api.aladhan.com/v1/timingsByCity?city=Diyarbakir&country=Turkey&method=13");
-
-    const j = await r.json();
-
-    const t = j.data.timings;
-
-    ezanSaatleri = {
-        Fajr: t.Fajr.slice(0,5),
-        Dhuhr: t.Dhuhr.slice(0,5),
-        Asr: t.Asr.slice(0,5),
-        Maghrib: t.Maghrib.slice(0,5),
-        Isha: t.Isha.slice(0,5)
-    };
-
- 
+const r = await fetch("aladhan.com");
+const j = await r.json();
+const t = j.data.timings;
+ezanSaatleri = {
+Fajr: t.Fajr.slice(0,5),
+Dhuhr: t.Dhuhr.slice(0,5),
+Asr: t.Asr.slice(0,5),
+Maghrib: t.Maghrib.slice(0,5),
+Isha: t.Isha.slice(0,5)
+};
 }
 function ezanKontrol(){
-
-    if(ezanModu) return;
-
-    const simdi = new Date();
-
-    const saat =
-        String(simdi.getHours()).padStart(2,"0") + ":" +
-        String(simdi.getMinutes()).padStart(2,"0");
-
-    if(Object.values(ezanSaatleri).includes(saat)){
-
-        ezanModu = true;
-
-        player.pause();
-
-        durum.innerText = "🕌 EZAN VAKTİ - Yayın durduruldu";
-
-        setTimeout(function(){
-
-            ezanModu = false;
-
-            durum.innerText = "";
-
-            player.play();
-
-        }, 5 * 60 * 1000); // 5 dakika
-
-    }
-
+if(ezanModu) return;
+const simdi = new Date();
+const saat = String(simdi.getHours()).padStart(2,"0") + ":" + String(simdi.getMinutes()).padStart(2,"0");
+if(Object.values(ezanSaatleri).includes(saat)){
+ezanModu = true;
+player.pause();
+durum.innerText = "🕌 EZAN VAKTİ - Yayın durduruldu";
+setTimeout(function(){
+ezanModu = false;
+durum.innerText = "";
+player.play();
+}, 5 * 60 * 1000); // 5 dakika
+}
 }
 /* ===== İSTEK ===== */
 async function istekGonder(){
- const ad=document.getElementById("istekAd").value.trim();
- const mesaj=document.getElementById("istekMesaj").value.trim();
- if(!ad||!mesaj)return;
- await client.from("requests").insert({name:ad,message:mesaj});
- document.getElementById("istekDurum").innerText="✅ Gönderildi";
+const ad=document.getElementById("istekAd").value.trim();
+const mesaj=document.getElementById("istekMesaj").value.trim();
+if(!ad||!mesaj)return;
+await client.from("requests").insert({name:ad,message:mesaj});
+document.getElementById("istekDurum").innerText="✅ Gönderildi";
 }
 havaDurumu();
-
 ezan();
-
 setInterval(ezanKontrol,1000);
-  
-</script>
-</body>
-</html>
